@@ -4,7 +4,7 @@
 
 > 2026학년도 2학기 Java 프로그래밍 기말 프로젝트  
 > 작성자: 오이청(Ouicheng) · 학번: 24143954  
-> GitHub: https://github.com/ouicheng/ostep-codespace-lab)  
+> GitHub:https://github.com/ouicheng/java-finalprository   
 > 난이도: 중간 · 1인 플레이 · 2D 탑다운 슈팅  
 > 버전: v2.0 (6개 스테이지 + 3지선다 강화 + 무한 모드)
 
