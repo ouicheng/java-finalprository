@@ -4,7 +4,7 @@
 
 > 2026 学年度第二学期《Java 程序设计》期末项目  
 > 作者：오이청（Ouicheng） · 学号：24143954  
-> GitHub：\[https://github.com/ouicheng/ostep-codespace-lab
+> GitHub：(https://github.com/ouicheng/java-finalprository)
 > 难度定位：中等 · 单人 · 2D 俯视角射击  
 > 版本：v2.0（六区域战役 + 三选一强化 + 无尽模式）
 
